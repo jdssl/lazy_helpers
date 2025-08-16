@@ -1,6 +1,6 @@
 <h1 align="center">Lazy helpers</h1>
 
-<h4 align="center"><i>Lazy helpers for lazy programmers 🦀</i></h4>
+<h3 align="center"><i>Lazy helpers for lazy programmers 🦀</i></h3>
 
 <div align="center">
     <a href="https://github.com/jdssl/lazy_helpers/stargazers"><img src="https://img.shields.io/github/stars/jdssl/lazy_helpers?color=eb746b&labelColor=1e2528&style=for-the-badge"></a>
